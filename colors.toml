@@ -1,0 +1,38 @@
+mode = "dark"
+
+# Palette based on akamud/vscode-theme-onedark:
+# https://github.com/akamud/vscode-theme-onedark
+accent = "#61AFEF"
+hyprland_active_border = "rgba(3e4451ff)"
+hyprland_inactive_border = "rgba(21252bcc)"
+active_border_color = "#3E4451"
+active_tab_background = "#3E4451"
+
+bg = "#282C34"
+dark_bg = "#21252B"
+darker_bg = "#181A1F"
+lighter_bg = "#2C313A"
+selection = "#4D78CC"
+selection_background = "#4D78CC"
+selection_foreground = "#FFFFFF"
+muted = "#5C6370"
+dark_fg = "#636D83"
+fg = "#ABB2BF"
+light_fg = "#D7DAE0"
+bright_fg = "#D7DAE0"
+
+red = "#E06C75"
+yellow = "#E5C07B"
+orange = "#D19A66"
+green = "#98C379"
+cyan = "#56B6C2"
+blue = "#61AFEF"
+magenta = "#C678DD"
+brown = "#BE5046"
+
+bright_red = "#E06C75"
+bright_yellow = "#E5C07B"
+bright_green = "#98C379"
+bright_cyan = "#56B6C2"
+bright_blue = "#61AFEF"
+bright_magenta = "#C678DD"

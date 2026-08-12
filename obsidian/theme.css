@@ -1,0 +1,234 @@
+/*
+ * Atom One Dark for Obsidian
+ * Palette source: /home/dev/src/omarchy-atom-dark-theme/RESEARCH.md
+ */
+
+body.theme-dark {
+  color-scheme: dark;
+
+  /* Canonical Atom One Dark palette. */
+  --atom-bg: #282c34;
+  --atom-bg-dark: #21252b;
+  --atom-bg-darker: #181a1f;
+  --atom-bg-light: #2c313a;
+  --atom-selection: #3e4451;
+  --atom-selection-strong: #4d78cc;
+  --atom-border: #3e4451;
+  --atom-muted: #5c6370;
+  --atom-secondary: #828997;
+  --atom-fg: #abb2bf;
+  --atom-fg-bright: #d7dae0;
+  --atom-red: #e06c75;
+  --atom-deep-red: #be5046;
+  --atom-orange: #d19a66;
+  --atom-yellow: #e5c07b;
+  --atom-green: #98c379;
+  --atom-cyan: #56b6c2;
+  --atom-blue: #61afef;
+  --atom-cursor: #528bff;
+  --atom-purple: #c678dd;
+
+  /* Obsidian surfaces. */
+  --background-primary: var(--atom-bg);
+  --background-primary-alt: var(--atom-bg-dark);
+  --background-secondary: var(--atom-bg-dark);
+  --background-secondary-alt: var(--atom-bg-darker);
+  --background-modifier-hover: #2c313a;
+  --background-modifier-active-hover: var(--atom-selection);
+  --background-modifier-border: var(--atom-border);
+  --background-modifier-border-hover: var(--atom-secondary);
+  --background-modifier-border-focus: var(--atom-blue);
+  --background-modifier-form-field: var(--atom-bg-dark);
+  --background-modifier-form-field-highlighted: var(--atom-bg-light);
+  --background-modifier-box-shadow: rgb(0 0 0 / 35%);
+  --background-modifier-cover: rgb(24 26 31 / 78%);
+  --background-modifier-error: color-mix(in srgb, var(--atom-red) 22%, var(--atom-bg));
+  --background-modifier-error-hover: color-mix(in srgb, var(--atom-red) 30%, var(--atom-bg));
+  --background-modifier-success: color-mix(in srgb, var(--atom-green) 20%, var(--atom-bg));
+  --background-modifier-message: var(--atom-bg-light);
+
+  /* Text and interactive states. */
+  --text-normal: var(--atom-fg);
+  --text-muted: var(--atom-secondary);
+  --text-faint: #6f7785;
+  --text-on-accent: var(--atom-bg-darker);
+  --text-on-accent-inverted: var(--atom-fg-bright);
+  --text-error: var(--atom-red);
+  --text-warning: var(--atom-yellow);
+  --text-success: var(--atom-green);
+  --text-accent: var(--atom-blue);
+  --text-accent-hover: #8bc7f7;
+  --text-selection: rgb(77 120 204 / 52%);
+  --text-highlight-bg: rgb(229 192 123 / 24%);
+  --text-highlight-bg-active: rgb(229 192 123 / 36%);
+  --interactive-normal: var(--atom-bg-light);
+  --interactive-hover: var(--atom-selection);
+  --interactive-accent: var(--atom-blue);
+  --interactive-accent-hover: #79bff5;
+  --interactive-accent-hsl: 207 82% 66%;
+  --interactive-success: var(--atom-green);
+  --caret-color: var(--atom-cursor);
+
+  /* Typography and content. */
+  --font-text-theme: "Inter", "Noto Sans", system-ui, sans-serif;
+  --font-interface-theme: "Inter", "Noto Sans", system-ui, sans-serif;
+  --font-monospace-theme: "JetBrains Mono", "Cascadia Code", "SFMono-Regular", Consolas, monospace;
+  --line-height-normal: 1.6;
+  --file-line-width: 76ch;
+  --h1-color: var(--atom-red);
+  --h2-color: var(--atom-yellow);
+  --h3-color: var(--atom-blue);
+  --h4-color: var(--atom-green);
+  --h5-color: var(--atom-purple);
+  --h6-color: var(--atom-cyan);
+  --bold-color: var(--atom-fg-bright);
+  --italic-color: var(--atom-yellow);
+  --link-color: var(--atom-blue);
+  --link-color-hover: #8bc7f7;
+  --link-external-color: var(--atom-cyan);
+  --link-external-color-hover: #7bcbd4;
+  --link-unresolved-color: var(--atom-red);
+  --link-unresolved-opacity: 0.85;
+
+  /* Editor and Markdown components. */
+  --blockquote-border-color: var(--atom-blue);
+  --blockquote-color: var(--atom-fg);
+  --code-background: var(--atom-bg-dark);
+  --code-normal: var(--atom-fg);
+  --code-comment: #7f8795;
+  --code-function: var(--atom-blue);
+  --code-important: var(--atom-red);
+  --code-keyword: var(--atom-purple);
+  --code-operator: var(--atom-cyan);
+  --code-property: var(--atom-red);
+  --code-punctuation: var(--atom-fg);
+  --code-string: var(--atom-green);
+  --code-tag: var(--atom-red);
+  --code-value: var(--atom-orange);
+  --code-normal: var(--atom-fg);
+  --tag-color: var(--atom-cyan);
+  --tag-color-hover: var(--atom-bg-darker);
+  --tag-background: color-mix(in srgb, var(--atom-cyan) 15%, transparent);
+  --tag-background-hover: var(--atom-cyan);
+  --table-header-background: var(--atom-bg-dark);
+  --table-header-background-hover: var(--atom-bg-light);
+  --table-row-alt-background: rgb(33 37 43 / 55%);
+  --table-row-background-hover: var(--atom-bg-light);
+  --table-border-color: var(--atom-border);
+  --hr-color: var(--atom-border);
+  --checkbox-color: var(--atom-blue);
+  --checkbox-color-hover: #79bff5;
+  --checkbox-border-color: var(--atom-secondary);
+  --checkbox-marker-color: var(--atom-bg-darker);
+
+  /* Navigation, tabs, prompts, and graph. */
+  --nav-item-color: var(--atom-fg);
+  --nav-item-color-hover: var(--atom-fg-bright);
+  --nav-item-color-active: var(--atom-fg-bright);
+  --nav-item-background-hover: var(--atom-bg-light);
+  --nav-item-background-active: var(--atom-selection);
+  --nav-indentation-guide-color: var(--atom-border);
+  --tab-text-color: var(--atom-secondary);
+  --tab-text-color-active: var(--atom-fg-bright);
+  --tab-background-active: var(--atom-bg);
+  --tab-outline-color: var(--atom-border);
+  --prompt-border-color: var(--atom-border);
+  --modal-border-color: var(--atom-border);
+  --divider-color: var(--atom-border);
+  --divider-color-hover: var(--atom-blue);
+  --ribbon-background: var(--atom-bg-dark);
+  --titlebar-background: var(--atom-bg-dark);
+  --titlebar-background-focused: var(--atom-bg-dark);
+  --status-bar-background: var(--atom-bg-dark);
+  --status-bar-border-color: var(--atom-border);
+  --graph-line: var(--atom-muted);
+  --graph-node: var(--atom-blue);
+  --graph-node-focused: var(--atom-yellow);
+  --graph-node-tag: var(--atom-cyan);
+  --graph-node-attachment: var(--atom-purple);
+
+  accent-color: var(--atom-blue);
+  scrollbar-color: var(--atom-muted) var(--atom-bg-dark);
+  scrollbar-width: thin;
+}
+
+/* Preserve strong keyboard focus throughout Obsidian. */
+body.theme-dark :where(
+  button,
+  input,
+  textarea,
+  select,
+  a,
+  [tabindex]:not([tabindex="-1"])
+):focus-visible {
+  outline: 2px solid var(--atom-blue);
+  outline-offset: 2px;
+}
+
+body.theme-dark ::selection {
+  background: rgb(77 120 204 / 58%);
+  color: #ffffff;
+}
+
+body.theme-dark .workspace-tab-header.is-active {
+  box-shadow: inset 0 -2px 0 var(--atom-blue);
+}
+
+body.theme-dark .nav-file-title.is-active,
+body.theme-dark .nav-folder-title.is-active {
+  border-inline-start: 2px solid var(--atom-blue);
+}
+
+body.theme-dark .markdown-rendered blockquote,
+body.theme-dark .HyperMD-quote {
+  background: color-mix(in srgb, var(--atom-blue) 7%, transparent);
+  border-inline-start-width: 3px;
+}
+
+body.theme-dark .markdown-rendered :not(pre) > code,
+body.theme-dark .cm-inline-code {
+  border: 1px solid var(--atom-border);
+  border-radius: 4px;
+  color: var(--atom-orange);
+}
+
+body.theme-dark .markdown-rendered pre,
+body.theme-dark .HyperMD-codeblock {
+  border: 1px solid var(--atom-border);
+}
+
+body.theme-dark .markdown-rendered table {
+  border-collapse: collapse;
+}
+
+body.theme-dark .markdown-rendered mark,
+body.theme-dark .cm-highlight {
+  border-radius: 3px;
+  color: var(--atom-fg-bright);
+}
+
+body.theme-dark .search-result-file-matched-text,
+body.theme-dark .suggestion-highlight {
+  background: rgb(229 192 123 / 26%);
+  color: var(--atom-fg-bright);
+}
+
+@media (prefers-contrast: more) {
+  body.theme-dark {
+    --text-muted: var(--atom-fg);
+    --text-faint: var(--atom-secondary);
+    --background-modifier-border: var(--atom-secondary);
+    --nav-item-background-active: #465063;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.theme-dark *,
+  body.theme-dark *::before,
+  body.theme-dark *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

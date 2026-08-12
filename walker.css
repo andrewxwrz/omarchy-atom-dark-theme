@@ -1,0 +1,17 @@
+/* Opaque Atom One Dark colors for Walker's omarchy-default theme. */
+@define-color selected-text #FFFFFF;
+@define-color text #ABB2BF;
+@define-color base #282C34;
+@define-color border #3E4451;
+@define-color foreground #D7DAE0;
+@define-color background #282C34;
+@define-color hover #2C313A;
+@define-color accent #61AFEF;
+
+window {
+  background: transparent;
+}
+
+window .box-wrapper {
+  background: alpha(@base, 0.94);
+}
